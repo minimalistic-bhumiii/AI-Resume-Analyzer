@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Sensitive or generated data
+DATA/recruiter_accounts.json
+DATA/*.csv
+DATA/*.xlsx
+DATA/saved_project/
